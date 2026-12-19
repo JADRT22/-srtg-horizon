@@ -1,0 +1,11 @@
+[package]
+name = "mod-srtg_horizon"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+zlib-rs = "=0.6.9"
+mc-native = { version = "0.1.8", default-features = false }
+mc-export = "0.1.0"
+
